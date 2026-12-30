@@ -15,7 +15,7 @@ export const GET: APIRoute = async () => {
     '',
     `> ${SITE.description}`,
     '',
-    "Jauge est un média indépendant français édité par Lumigency, écrit par des entrepreneurs pour les freelances, solopreneurs et petites structures. Les contenus s'appuient sur des tests réels, des prix vérifiés et datés, et des avis assumés. Les liens affiliés sont signalés dans chaque article.",
+    "Jauge est un média indépendant français, écrit par des entrepreneurs pour les freelances, solopreneurs et petites structures. Les contenus s'appuient sur des tests réels, des prix vérifiés et datés, et des avis assumés. Les liens affiliés sont signalés dans chaque article.",
     '',
     '## Rubriques',
     '',
